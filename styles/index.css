@@ -1,0 +1,145 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    color: white;
+    background: #0f172a;
+}
+
+header{
+    padding: 100px 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.fotoperfil{
+margin-bottom: 30px;
+color: #9d35a8;
+height: 230px;
+width: 230px;
+border-radius: 50%;
+border: 2px; ;
+object-fit: cover;
+box-shadow: 0 0 25px rgba(59, 130, 246, 0.5);
+}
+
+h1{
+    font-size: 40px;
+    margin-bottom: 20px 0 20px 0;
+}
+
+.parrafo_1{
+    display: inline-block;
+    margin: 10px 0;
+    color: #cbd5f5;
+    margin-bottom: 5px;
+    padding: 0 15px 5px 15px;
+    border-bottom: 2px solid white;
+    font-size: 16px;
+    opacity: 0.8;
+}
+
+.boton_verproyectos{
+    margin-top: 20px;
+    padding: 15px 30px;
+    border-radius: 30px;
+    background: #3b82f6;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(192, 216, 255, 0.4);
+    transition: 0.3s;
+}
+.boton_verproyectos:hover{
+    background: rgb(76, 86, 231);
+    transform: scale(1.20);
+    color: rgb(201, 201, 201);
+    box-shadow: 0 0 20px;
+    descent-override: 10px;
+}
+
+h2{
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: white;
+}
+p{
+    color: #cbd5f5;
+    line-height: 1.6;
+    font-size: 19px;
+}
+
+ul{
+    margin-top: 15px;
+    list-style: none;
+    display: flex;
+    gap: 35px;
+    margin-top: 20px;
+}
+
+li{
+    margin-bottom: 10px;
+    margin-left: 5px;
+    background: #1e293b;
+    padding: 9px 10px;
+    color: white;
+    border-radius: 20px;
+}
+
+.contenedor{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card{
+background: #61115f;
+width: calc(50% - 10px);
+padding: 20px;
+font-weight: bold;
+color: #00000069;
+border-radius: 30px;
+box-shadow: 0 0 10px;
+width: 500px;
+height: 300px;
+margin: 10px 5px 50px 110px;
+transition: 0.3s;
+}
+
+.card:hover{
+    background: #780887;
+    box-shadow: 0 0 100px;
+    transform: scale(1.10);
+    font-weight: bold;
+    color: rgb(0, 0, 0);
+}
+
+
+@media(max-width: 600px){
+h1{
+    font-size: 28px;
+
+}
+
+.fotoperfil{
+    width: 100px;
+    height: 100px;
+}
+.boton_verproyectos{
+    padding: 10px 20px;
+    font-size: 14px;
+}
+.boton_verproyectos:hover{
+    background: rgb(30, 201, 0);
+    transform: scale(1.10);
+}
+header{
+    padding: 60px 15px;
+}
+}
